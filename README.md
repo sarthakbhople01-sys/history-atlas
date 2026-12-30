@@ -1,7 +1,7 @@
 <p align="center"><img src="banner.svg" alt="World History Atlas: a world map with highlighted countries" width="100%"></p>
 
 <p align="center">
-  <a href="https://YOUR-USERNAME.github.io/history-atlas/"><img src="https://img.shields.io/badge/🌍_Open_the_atlas-b0266b?style=for-the-badge" alt="Open the atlas"></a>
+  <a href="https://sarthakbhople01-sys.github.io/history-atlas/"><img src="https://img.shields.io/badge/🌍_Open_the_atlas-b0266b?style=for-the-badge" alt="Open the atlas"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-CC0-14303a?style=for-the-badge" alt="Code license: CC0"></a>
 </p>
 
